@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+
+# Dependencies and builds
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Local Claude Code settings
+.claude/settings.local.json
