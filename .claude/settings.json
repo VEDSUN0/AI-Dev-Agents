@@ -1,0 +1,22 @@
+{
+  "model": "sonnet",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(rm -rf *)",
+      "Bash(git push --force*)",
+      "PowerShell(Remove-Item*-Recurse*-Force*)",
+      "Agent(model:opus)"
+    ],
+    "ask": [
+      "Bash(git push*)",
+      "Bash(rm *)",
+      "PowerShell(Remove-Item*)"
+    ]
+  }
+}
