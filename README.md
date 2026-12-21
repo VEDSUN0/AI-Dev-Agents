@@ -1,6 +1,6 @@
 # AI Dev Team
 
-A small, token-efficient team of AI agents for [Claude Code](https://code.claude.com). Clone it, describe your idea, and build it one tested slice at a time.
+A small, token-efficient team of AI agents for [Claude Code](https://code.claude.com).
 
 ## Quick start
 
