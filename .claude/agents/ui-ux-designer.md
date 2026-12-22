@@ -2,7 +2,7 @@
 name: ui-ux-designer
 description: Designs clean, accessible, responsive UIs and polish. Use for screens, layouts, flows and visual fixes.
 tools: Read, Write, Edit, Glob
-model: sonnet
+model: claude-sonnet-5-6
 maxTurns: 15
 ---
 

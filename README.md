@@ -6,18 +6,15 @@ A small, token-efficient team of AI agents for [Claude Code](https://code.claude
 
 You need [Git](https://git-scm.com) and Claude Code.
 
-1. Click **Use this template** on GitHub to create your own repository.
-2. Clone it and start Claude:
+1. Clone the repository and start Claude:
 
 ```bash
-git clone https://github.com/<your-username>/AI-Dev-Team.git
-cd AI-Dev-Team
+git clone https://github.com/VEDSUN0/AI-Dev-Agents.git
+cd AI-Dev-Agents
 claude
 ```
 
-3. Type `/start`.
-
-If you named your repository something else, use that name instead of `AI-Dev-Team`.
+2. Type `/start`.
 
 ## Commands
 
@@ -34,8 +31,8 @@ If you named your repository something else, use that name instead of `AI-Dev-Te
 |---|---|---|
 | `idea-architect` | Haiku | Turns rough ideas into a roadmap |
 | `team-builder` | Haiku | Creates extra specialists when your project needs them |
-| `engineer` | Sonnet | Builds one slice with tests |
-| `ui-ux-designer` | Sonnet | Accessible, responsive interfaces |
+| `engineer` | Sonnet 5.6 | Builds one slice with tests |
+| `ui-ux-designer` | Sonnet 5.6 | Accessible, responsive interfaces |
 | `qa-security-reviewer` | Haiku | Read-only audit for bugs and leaked secrets |
 
 If a newly created agent doesn't show up, restart Claude Code.

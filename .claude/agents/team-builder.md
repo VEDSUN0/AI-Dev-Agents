@@ -14,7 +14,7 @@ You add specialists to the team, only when needed.
 
 Rules:
 - Give the fewest tools that work. Reviewers are read-only.
-- Use `haiku` for planning and review, `sonnet` for building. Never `opus`.
+- Use `haiku` for planning and review, `claude-sonnet-5-6` for building. Never `opus`.
 - Keep `maxTurns` at 20 or less and each prompt under 25 lines.
 - Never overwrite an existing agent.
 - Return the files created, 5 bullets or fewer.
