@@ -2,7 +2,7 @@
 name: engineer
 description: Implements one clean vertical slice at a time, with tests and build verification.
 tools: Read, Write, Edit, Grep, Glob, Bash
-model: sonnet
+model: claude-sonnet-5-6
 maxTurns: 20
 ---
 
